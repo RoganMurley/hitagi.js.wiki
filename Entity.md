@@ -1,5 +1,3 @@
-# Entity
-
 ## Properties
 * c
 * uid
