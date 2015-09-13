@@ -1,0 +1,1 @@
+Hitagi is an HTML5 game development framework with an Entity-Component-System architecture.
