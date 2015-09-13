@@ -1,5 +1,5 @@
 # About
-Hitagi is an HTML5 game development framework based on an [Entity-Component-System](https://en.wikipedia.org/wiki/Entity_component_system) architecture.
+Hitagi is an HTML5 game development framework based on an [Entity-Component-System](https://en.wikipedia.org/wiki/Entity_component_system) architecture. It makes the best of JavaScript by embracing the "good parts".
 
 # How does it work?
 * Entities are our data, made of 'building blocks' called Components.
