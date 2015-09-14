@@ -1,1 +1,1 @@
- 
+Systems describe how the game state responds to changes in the World. They can also be told to track certain Components, allowing them to keep references to all Entities with those Components at any time.
