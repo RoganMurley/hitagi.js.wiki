@@ -1,1 +1,1 @@
- 
+Components represent some aspect of an Entity's state, following the principle of 'composition over inheritance'. They are typically Plain Old JavaScript Objects and are easy to prototype using object literals. Occasionally they use getters and setters to implement things like proxies and read-only properties.
