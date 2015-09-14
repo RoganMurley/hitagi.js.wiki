@@ -1,6 +1,5 @@
 Welcome to the Hitagi documentation!
 
-`
 {
     Entity,
     World,
@@ -30,4 +29,3 @@ Welcome to the Hitagi documentation!
         VelocitySystem
     }
 }
-`
