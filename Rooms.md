@@ -6,14 +6,19 @@ A Room is a saved collection of Entities ready to be loaded into the World. A 'R
 ```
 var rooms = new hitagi.Rooms(world);
 
-var savedRoom = rooms.saveRoom(arrayOfEntities);
+var savedRoom = rooms.saveRoom(entities);
 rooms.loadRoom(savedRoom);
 ```
 
 ## Methods
 
-### saveRoom
+**saveRoom**
 Saves an array of Entities as a Room. Rooms do not preserve Entity UIDs.
+```
+parameters:
+    entities - Array of Entities to save
+return: Room object
+```
 
-### loadRoom
+**loadRoom**
 Loads a Room into the World, clearing it first. Room Entities are assigned new UIDs.
