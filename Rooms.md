@@ -15,7 +15,7 @@ rooms.loadRoom(savedRoom);
 ## Constructor
 ```
 parameters:
-    world: World instance
+    world: Instance of a World.
 ```
 
 ## Methods
