@@ -31,7 +31,6 @@ Exposes attached Components for easy access as a sealed object mapping Component
 {
     componentID: component
 }
-sealed
 ```
 
 **uid**:
