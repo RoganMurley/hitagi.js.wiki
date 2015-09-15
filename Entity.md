@@ -25,18 +25,18 @@ parameters:
 
 ## Properties
 
-**c**
+**c**:
 Entities store their components for easy access as the property 'c', an object mapping component IDs to components. This property is sealed, so make sure to attach or remove components using the appropriate methods.
 
-**uid**
+**uid**:
 Entities automatically generate their own unique identifier (UID). These UIDs are used by the World and Systems to identify the Entity. They are NOT preserved on World load/save, instead a new ID is given to an Entity when it's loaded. 
 
-**world**
+**world**:
 Entities store a reference to the World they've been added to.
 
 ## Methods
 
-**attach**
+**attach**:
 Attaches a Component to the Entity, throws an error if it's dependencies are not satisfied.
 ```
 parameters:
@@ -44,7 +44,7 @@ parameters:
 return: Entity, for chaining
 ```
 
-**detach**
+**detach**:
 Detaches a Component from an Entity. Throws an error if the Entity's components no longer satisfy their dependencies.
 ```
 parameters:
@@ -52,7 +52,7 @@ parameters:
 return: nothing
 ```
 
-**has**
+**has**:
 Checks if an Entity has the given Component attached.
 ```
 parameters:
