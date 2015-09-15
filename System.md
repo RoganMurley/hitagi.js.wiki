@@ -4,38 +4,84 @@ A **System** describes how the game state responds to changes in the [World](htt
 TODO
 
 ## Optional properties
-**update**
-Systems can implement an **update** property. This is an object mapping Component IDs to update functions. The update functions are called passing an Entity and a delta time every world tick for each Entity with that Component ID.
 
-**build**
-Systems can implement a **build** property. This is an object mapping Component IDs to build functions. The build functions are called passing an Entity when an Entity is added to the World.
+**update**:
+During a tick the System gets the chance to update Entities with Components it's interested in. This property is an object mapping Component IDs to functions that update Entities with those Components.
+```
+{
+    string: function {
+            parameters:
+                entity - Entity being updated
+                dt - delta time
+            return nothing
+        }
+}
+```
 
-**destroy**
-Systems can implement a **destroy** property. This is an object mapping Component IDs to destroy functions. The destroy functions are called passing an Entity when an Entity is removed from the World.
+**build**:
+When an Entity is added to the World a System gets the chance to do something with it ('build' it) if it has Components it's interested in. This property is an object mapping Component IDs to functions that build Entities with those Components.
+```
+{
+    string: function {
+            parameters:
+                entity - Entity being built
+            return nothing
+        }
+}
+```
 
-**$tracking**
-Systems can implement a **$tracking** property. This is an object mapping Component IDs to a tracking type, which is a string of value 'many' or 'single'. This causes the System to keep a reference to every Entity with those Component IDs on a property called **$tracked**. The **$tracked** property is an object mapping Component IDs to Entities. If the tracking type is 'single' then the IDs map to a single entity, an throw an error whenever the World has more than one of these Components. If the tracking type is 'many' then the ID maps to an object mapping Entity UIDs to Entities.
+**destroy**:
+When an Entity is removed from the World a System gets the chance to do something with it ('destroy' it) if it has Components it's interested in. This property is an object mapping Component IDs to functions that destroy Entities with those Components.
+```
+{
+    string: function {
+            parameters:
+                entity - Entity being destroyed
+            return nothing
+        }
+}
+```
 
-**$tracked**
+**$tracking**:
+Systems may want to keep references to all Entities with Components they're interested in. The $tracking object maps Component IDs to a string with the values 'many' or 'single'. Any Entities in the World with these Components are referenced by the '$tracked' property (see below). If a Component is marked as 'single', an error will be thrown if the World has more then one Entity with that Component.
+```
+{
+    string: 'many' or 'single'
+}
+```
+
+**$tracked**:
+This property keeps references to Entities with the Components tracked by the $tracking property. It is a map of Component IDs to either a single Entity in the case of the tracking type being 'single', or a map of Entity UIDs to Entities if the tracking type is 'many'.
+
+**This property is auto-generated and so should not be changed.**
+```
+{
+    string: Single tracked Entity,
+    string: {
+        string: Many tracked Entity
+    }
+}
+```
 
 ## Optional methods
-**tickStart**
+
+**tickStart**:
 Called by the World at the start of every tick, before updates occur.
 ```
 parameters:
-    dt - Delta time (time since last tick).
+    dt - delta time
 return: nothing
 ```
 
-**tickEnd**
+**tickEnd**:
 Called by the World at the end of every tick, after updates occur.
 ```
 parameters:
-    dt - Delta time (time since last tick).
+    dt - delta time
 return: nothing
 ```
 
-**deregister**
+**deregister**:
 Called by the World when the system is deregistered. Used for cleanup.
 Called by the World at the start of every tick, before updates occur.
 ```
