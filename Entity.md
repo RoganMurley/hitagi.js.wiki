@@ -24,6 +24,7 @@ parameters:
 ```
 
 ## Properties
+
 **c**
 Entities store their components for easy access as the property 'c', an object mapping component IDs to components. This property is sealed, so make sure to attach or remove components using the appropriate methods.
 
@@ -34,11 +35,27 @@ Entities automatically generate their own unique identifier (UID). These UIDs ar
 Entities store a reference to the World they've been added to.
 
 ## Methods
+
 **attach**
-Attaches a Component to the Entity. Throws an error if the Component's dependencies are not satisfied. Returns the Entity for use with chaining.
+Attaches a Component to the Entity, throws an error if it's dependencies are not satisfied.
+```
+parameters:
+    component - Component to be attached to Entity.
+return: Entity, for chaining
+```
 
 **detach**
 Detaches a Component from an Entity. Throws an error if the Entity's components no longer satisfy their dependencies.
+```
+parameters:
+    componentID - ID of component to be detached from Entity.
+return: nothing
+```
 
 **has**
 Checks if an Entity has the given Component attached.
+```
+parameters:
+    componentID - Component to check for.
+return: Boolean
+```
