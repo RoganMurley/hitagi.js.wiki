@@ -52,8 +52,6 @@ Systems may want to keep references to all Entities with Components they're inte
 
 **$tracked**:
 This property keeps references to Entities with the Components tracked by the $tracking property. It is a map of Component IDs to either a single Entity in the case of the tracking type being 'single', or a map of Entity UIDs to Entities if the tracking type is 'many'.
-
-**This property is auto-generated and so should not be changed.**
 ```
 {
     string: Single tracked Entity,
