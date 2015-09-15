@@ -6,6 +6,6 @@ An Entity represents the state of something in the game. It could represent some
 * **world** - Entities store a reference to the World they've been added to.
 
 ## Methods
-* **attach**
-* **detach**
+* **attach** - Attaches a Component to the Entity. Throws an error if the Component's dependencies are not satisfied. Returns the Entity for use with chaining.
+* **detach** - Detaches a Component from an Entity. Throws an error if the Entity's components no longer satisfy their dependencies.
 * **has**
