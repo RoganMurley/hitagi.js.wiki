@@ -1,7 +1,27 @@
 A **World** contains and wires together [Entities](https://github.com/RoganMurley/hitagi.js/wiki/Entity) and [Systems](https://github.com/RoganMurley/hitagi.js/wiki/System). When something happens, such as adding/removing an [Entity](https://github.com/RoganMurley/hitagi.js/wiki/Entity) or ticking time forward, corresponding methods on the [Systems](https://github.com/RoganMurley/hitagi.js/wiki/System) are called. The **World** also exposes methods to export its [Entites](https://github.com/RoganMurley/hitagi.js/wiki/Entity) as [Rooms](https://github.com/RoganMurley/hitagi.js/wiki/Rooms).
 
 ## Usage
-TODO
+```
+    var world = new hitagi.World();
+    world.register(new hitagi.systems.VelocitySystem());
+
+    var entity = new hitagi.Entity()
+        .attach(new hitagi.components.Position({
+            x: 0,
+            y: 0
+        }))
+        .attach(new hitagi.components.Velocity({
+            xspeed: 0,
+            yspeed: 0
+        }));
+    world.add(entity);
+
+    requestAnimationFrame(animate);
+    function animate() {
+        world.tick();
+        requestAnimationFrame(animate);
+    }
+```
 
 ## Methods
 **add**:
