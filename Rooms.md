@@ -10,6 +10,11 @@ var savedRoom = rooms.saveRoom(entities);
 rooms.loadRoom(savedRoom);
 ```
 
+## Constructor
+```
+world: World instance 
+```
+
 ## Methods
 
 **saveRoom**
@@ -25,5 +30,5 @@ Clears the World then loads a Room into it. Room Entities are assigned new UIDs.
 ```
 parameters:
     room - Room to load.
-return: ***nothing***
+return: nothing
 ```
