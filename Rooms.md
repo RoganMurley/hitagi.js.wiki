@@ -4,8 +4,10 @@ A Room is a saved collection of Entities ready to be loaded into the World. A 'R
 
 ## Usage
 ```
+var world = new hitagi.World();
 var rooms = new hitagi.Rooms(world);
 
+var entities = [new hitagi.Entity(), new hitai.Entity(), new hitagi.Entity()];
 var savedRoom = rooms.saveRoom(entities);
 rooms.loadRoom(savedRoom);
 ```
