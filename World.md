@@ -1,4 +1,4 @@
-A World contains and wires together Entities and Systems. When something happens, such as adding/removing an Entity or ticking time forward, corresponding methods on the Systems are called. The World also exposes methods to export its Entites as Rooms.
+A **World** contains and wires together [Entities](https://github.com/RoganMurley/hitagi.js/wiki/Entity) and [Systems](https://github.com/RoganMurley/hitagi.js/wiki/System). When something happens, such as adding/removing an [Entity](https://github.com/RoganMurley/hitagi.js/wiki/Entity) or ticking time forward, corresponding methods on the [Systems](https://github.com/RoganMurley/hitagi.js/wiki/System) are called. The **World** also exposes methods to export its [Entites](https://github.com/RoganMurley/hitagi.js/wiki/Entity) as [Rooms](https://github.com/RoganMurley/hitagi.js/wiki/Rooms).
 
 ## Usage
 TODO
