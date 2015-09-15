@@ -14,7 +14,7 @@ var positionComponent = {
     $id: 'position',
     x: 0,
     y: 0
-}
+};
 ```
 
 Constructor functions provide a more robust and reusable solution:
