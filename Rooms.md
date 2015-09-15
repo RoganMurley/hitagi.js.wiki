@@ -16,9 +16,14 @@ rooms.loadRoom(savedRoom);
 Saves an array of Entities as a Room. Rooms do not preserve Entity UIDs.
 ```
 parameters:
-    entities - Array of Entities to save
+    entities - Array of Entities to save to Room.
 return: Room object
 ```
 
 **loadRoom**
-Loads a Room into the World, clearing it first. Room Entities are assigned new UIDs.
+Clears the World then loads a Room into it. Room Entities are assigned new UIDs.
+```
+parameters:
+    room - Room to load.
+return: ***nothing***
+```
