@@ -38,15 +38,15 @@ world.add(entity);
 **$id**:
 Unique identifier used by Entities and Systems to identify Components.
 
-'''
+```
 string
-'''
+```
 
 ## Optional properties
 
 **$deps**:
 Dependencies required when attached to an Entity. For example, a Velocity component requires a Position component to make any sense.
 
-'''
+```
 [string]
-'''
+```
