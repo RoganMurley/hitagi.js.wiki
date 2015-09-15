@@ -1,5 +1,7 @@
 Welcome to the Hitagi documentation!
 
+
+Hitagi manifests itself as the object seen below:
 ```
 {
     Entity,
