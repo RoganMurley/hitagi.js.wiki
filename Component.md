@@ -1,10 +1,25 @@
 A **Component** represent some aspect of an [Entity's](https://github.com/RoganMurley/hitagi.js/wiki/Entity) state, following the principle of ['composition over inheritance'](https://en.wikipedia.org/wiki/Composition_over_inheritance). They are typically [Plain Old JavaScript Objects](https://en.wikipedia.org/wiki/Plain_Old_Java_Object), occasionally having getters and setters to implement things like proxies and read-only properties.
 
-A Component MUST have the property **$id**. This is a unique identifier that Entities and Systems use to identify components.
+## Usage
+#TODO
 
-A Component optionally has the property **$deps**. This is an array of IDs of Components that this Component depends on. For example, a Velocity component requires a Position component to make any sense.
+## Required properties
 
-A Component can have other arbitrary properties.
+**$id**:
+Unique identifier used by Entities and Systems to identify Components.
+
+'''
+string
+'''
+
+## Optional properties
+
+**$deps**:
+Dependencies required when attached to an Entity. For example, a Velocity component requires a Position component to make any sense.
+
+'''
+[string]
+'''
 
 ## Making components
 
