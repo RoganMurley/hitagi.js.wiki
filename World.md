@@ -18,7 +18,7 @@ A **World** contains and wires together [Entities](https://github.com/RoganMurle
 
     requestAnimationFrame(animate);
     function animate() {
-        world.tick();
+        world.tick(1000);
         requestAnimationFrame(animate);
     }
 ```
