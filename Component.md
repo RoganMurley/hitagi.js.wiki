@@ -10,7 +10,7 @@ A Component can have other arbitrary properties.
 
 Object literals are great for prototyping Components:
 ```
-{
+var positionComponent = {
     $id: 'position',
     x: 0,
     y: 0
