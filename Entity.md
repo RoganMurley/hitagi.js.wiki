@@ -26,7 +26,12 @@ parameters:
 ## Properties
 
 **c**:
-Entities store their components for easy access as the property 'c', an object mapping component IDs to components. This property is sealed, so make sure to attach or remove components using the appropriate methods.
+Exposes attached Components for easy access. It's a sealed object mapping Component IDs to Components.
+```
+{
+    componentID: component
+}
+```
 
 **uid**:
 Entities automatically generate their own unique identifier (UID). These UIDs are used by the World and Systems to identify the Entity. They are NOT preserved on World load/save, instead a new ID is given to an Entity when it's loaded. 
