@@ -20,6 +20,7 @@ var PositionComponent = function (params) {
 };
 ```
 
+Example usage:
 ```
 var ScoreComponent = function () {
     this.$id = 'score';
