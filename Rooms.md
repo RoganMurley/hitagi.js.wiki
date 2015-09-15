@@ -20,7 +20,7 @@ parameters:
 
 ## Methods
 
-**saveRoom**
+**saveRoom**:
 Saves an array of Entities as a Room. Rooms do not preserve Entity UIDs.
 ```
 parameters:
@@ -28,7 +28,7 @@ parameters:
 return: Room object
 ```
 
-**loadRoom**
+**loadRoom**:
 Clears the World then loads a Room into it. Room Entities are assigned new UIDs.
 ```
 parameters:
