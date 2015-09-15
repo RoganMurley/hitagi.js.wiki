@@ -1,4 +1,10 @@
-A Room is a saved collection of Entities ready to be loaded into the World. A 'Rooms' object takes a World parameter in its constructor function, and then exposes methods for saving Rooms and loading them into the World.
+A Room is a saved collection of Entities ready to be loaded into the World. A 'Rooms' object provides methods for saving Rooms and loading them into the World.
+
+# Rooms
+```
+var world = new hitagi.World();
+var rooms = new hitagi.Rooms(world);
+```
 
 ## Methods
 * **saveRoom** - Saves an array of Entities as a Room. Rooms do not preserve Entity UIDs.
