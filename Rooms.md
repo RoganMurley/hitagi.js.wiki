@@ -21,7 +21,7 @@ parameters:
 ## Methods
 
 **saveRoom**:
-Saves an array of Entities as a Room. Rooms do not preserve Entity UIDs.
+Saves an array of Entities as a Room. Note that a Room does not preserve Entity UIDs.
 ```
 parameters:
     entities - Array of Entities to save to Room.
