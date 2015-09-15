@@ -29,7 +29,7 @@ parameters:
 Exposes attached Components for easy access as a sealed object mapping Component IDs to Components.
 ```
 {
-    componentID: component
+    string: component
 }
 ```
 
