@@ -1,8 +1,8 @@
-A **Component** represent some aspect of an [Entity's](https://github.com/RoganMurley/hitagi.js/wiki/Entity) state, following the principle of ['composition over inheritance'](https://en.wikipedia.org/wiki/Composition_over_inheritance). They are typically [Plain Old JavaScript Objects](https://en.wikipedia.org/wiki/Plain_Old_Java_Object), occasionally having getters and setters to implement things like proxies and read-only properties.
+A **Component** represents some aspect of an [Entity's](https://github.com/RoganMurley/hitagi.js/wiki/Entity) state, following the principle of ['composition over inheritance'](https://en.wikipedia.org/wiki/Composition_over_inheritance). It is typically a [Plain Old JavaScript Object](https://en.wikipedia.org/wiki/Plain_Old_Java_Object), occasionally having some getters and setters to implement things like proxies to third-party libraries and read-only properties.
 
 ## Usage
 
-Object literals are great for prototyping Components:
+Object literals are great for prototyping:
 ```
 var positionComponent = {
     $id: 'position',
@@ -18,6 +18,18 @@ var PositionComponent = function (params) {
     this.x = params.x;
     this.y = params.y;
 };
+```
+
+```
+var ScoreComponent = function () {
+    this.$id = 'score';
+    this.value = 0;
+};
+
+var world = new hitagi.World();
+var entity = new hitagi.Entity
+    .attach(new ScoreComponent());
+world.add(entity);
 ```
 
 ## Required properties
