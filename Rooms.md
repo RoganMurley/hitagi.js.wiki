@@ -24,13 +24,13 @@ parameters:
 Saves an array of Entities as a Room. Note that a Room does not preserve Entity UIDs.
 ```
 parameters:
-    entities - [entity]
-return: room
+    entities - Array of Entities
+return: Saved room
 ```
 
 **loadRoom**:
 Clears the World then loads a Room into it. Room Entities are assigned new UIDs.
 ```
 parameters:
-    room - room
+    room - Room to be loaded
 ```
