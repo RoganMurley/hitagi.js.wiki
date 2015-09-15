@@ -9,19 +9,19 @@ A Component can have other arbitrary properties.
 ## Making components
 
 Object literals are great for prototyping Components:
-`
+```
 {
     $id: 'position',
     x: 0,
     y: 0
 }
-`
+```
 
 Constructor functions provide a more robust and reusable solution:
-`
+```
 var PositionComponent = function (params) {
     this.$id = 'position';
     this.x = params.x;
     this.y = params.y;
 };
-`
+```
