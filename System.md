@@ -113,7 +113,6 @@ return: nothing
 
 **deregister**:
 Called by the World when the system is deregistered. Used for cleanup.
-Called by the World at the start of every tick, before updates occur.
 ```
 parameters:
     none
