@@ -60,7 +60,7 @@ Detaches a Component from an Entity. Throws an error if the Entity's components 
 ```
 parameters:
     componentID - ID of component to be detached from Entity.
-return: nothing
+return: Entity, for chaining
 ```
 
 **has**:
