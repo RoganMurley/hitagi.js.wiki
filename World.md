@@ -58,7 +58,7 @@ return: System that's just been registered
 Deregister a System from the World.
 ```
 parameters:
-    systemID - ID of System to be deregistered.
+    system - System to be deregistered.
 return: nothing
 ```
 
