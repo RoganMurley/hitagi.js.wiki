@@ -135,3 +135,71 @@ return: {
     number: y position of mouse
 }
 ```
+
+# CollisionSystem
+Allows testing for collisions between an Entity and other entities. Can also calculate a resolution vector between two entities.
+
+## Usage
+```javascript
+var world = new hitagi.World();
+var collisionSystem = world.register(new hitagi.systems.CollisionSystem());
+
+var entity1 = new hitagi.Entity()
+    .attach(new hitagi.components.Position({
+        x: 0,
+        y: 0
+    }))
+    .attach(new hitagi.components.Collision({
+        width: 32,
+        height: 32
+    }));
+
+var entity2 = new hitagi.Entity()
+    .attach(new hitagi.components.Position({
+        x: 8,
+        y: 8
+    }))
+    .attach(new hitagi.components.Collision({
+        width: 32,
+        height: 32
+    }));
+
+world.add(entity1);
+world.add(entity2);
+
+var hit = collisionSystem.collide(entity1, 'collision');
+hit[0] == entity2
+```
+
+## Constructor
+```
+parameters:
+    none
+```
+
+## Methods
+**collide**:
+Test for collisions between an Entity and other Entities with a given Component, returning an array of the colliding entities. You can pretend that the entity is at a different position than it actually is by putting 'x' and 'y' properties on the params object. 
+```
+parameters:
+    entity: Entity
+    string: Component ID
+    params: {
+        x: number: pretend that the Entity is at this x position
+        y: number: pretend that the Entity is at this y position
+    }
+return: [entity]
+```
+
+**resolutionVector**:
+Calculate the resolution vector between an entity and some given colliding entity. Like the 'collide' method, you can pretend that the entity is at a different position than it actually is by putting 'x' and 'y' properties on the params object
+```
+parameters:
+    entity: Entity
+    entity: Other entity to resolve against
+    params: {
+        x: number: pretend that the Entity is at this x position
+        y: number: pretend that the Entity is at this y position
+    }
+return: [entity]
+```
