@@ -114,6 +114,17 @@ parameters:
 return: nothing
 ```
 
+**check**:
+Checks if an action is occurring. If the option 'once' is true, the action is considered only to occur once per input rather than as long as an input is occuring.
+```
+parameters:
+    string: Action name
+    options: {
+        boolean: once
+    }
+return: boolean
+```
+
 **getMouse**:
 Returns the current mouse position.
 ```
