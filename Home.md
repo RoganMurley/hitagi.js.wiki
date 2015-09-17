@@ -4,7 +4,7 @@ Welcome to the Hitagi documentation!
 Hitagi is structured as follows:
 <pre>
 {
-    Entity,
+    [Entity](https://github.com/RoganMurley/hitagi.js/wiki/Entity),
     World,
     Rooms,
     utils,
