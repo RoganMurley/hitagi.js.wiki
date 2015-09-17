@@ -206,3 +206,67 @@ return: {
     number: y resolution vector
 }
 ```
+
+# PixiRenderSystem
+Renders Graphics to a canvas using the pixi.js graphics library. Will try to render using WebGL, but will use Canvas 2D as a fallback. Default canvas size is 600x400, but this can be changed by passing options to the constructor.
+
+## Usage
+```javascript
+var world = new hitagi.World();
+var renderSystem = new hitagi.systems.PixiRenderSystem();
+world.register(renderSystem);
+
+renderSystem.load('player.png');
+document.body.appendChild(renderSystem.view);
+
+var entity = new hitagi.Entity()
+    .attach(new hitagi.components.Position({
+       x: 0,
+       y: 0
+    }))
+    .attach(new hitagi.components.Graphic()
+    .attach(new hitagi.components.staticSprite({
+        path: 'player.png'     
+    }));
+world.add(entity);
+
+requestAnimationFrame(animate);
+function animate() {
+    world.tick(1000);
+    requestAnimationFrame(animate);
+}
+```
+
+## Constructor
+```
+parameters:
+    params: {
+        number: width of canvas (default 600)
+        number: height of canvas (default 400)
+    }
+```
+
+## Properties
+**view**:
+Canvas context to be added to DOM. The system does all rendering to this context.
+
+```
+Canvas context
+```
+
+## Methods
+**render**:
+Render the graphics to the canvas context. The canvas context (see view property) must be in the DOM for you to actually see this.
+```
+parameters:
+    none
+return: nothing
+```
+
+**load**:
+Load an asset so that it is ready to be rendered.
+```
+parameters:
+    string - Path to asset.
+return: nothing
+```
