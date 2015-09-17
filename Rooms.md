@@ -1,7 +1,5 @@
 A Room is a saved collection of Entities ready to be loaded into the World. A 'Rooms' object provides methods for saving Rooms and loading them into the World.
 
-# Rooms
-
 ## Usage
 ```javascript
 var world = new hitagi.World();
