@@ -1,7 +1,7 @@
 A **System** describes how the game state responds to changes in the [World](https://github.com/RoganMurley/hitagi.js/wiki/World). They can be told to track certain [Components](https://github.com/RoganMurley/hitagi.js/wiki/Component), allowing them to keep references to all [Entities](https://github.com/RoganMurley/hitagi.js/wiki/Entity) with those [Components](https://github.com/RoganMurley/hitagi.js/wiki/Component) at any time.
 
 ## Usage
-```
+```javascript
 var VelocitySystem = {
     update: function (entity, dt) {
         entity.c.position.x += utils.delta(entity.c.velocity.xspeed, dt);
@@ -10,7 +10,7 @@ var VelocitySystem = {
 };
 ```
 
-```
+```javascript
 var VelocitySystem = function () {
     this.update = {
         velocity: function (entity, dt) {
@@ -21,7 +21,7 @@ var VelocitySystem = function () {
 };
 ```
 
-```
+```javascript
 var PlayerSystem = function () {
     this.$tracking = {
         'player': 'single',
