@@ -70,3 +70,57 @@ parameters:
     string - Path to sound.
 return: nothing
 ```
+
+# ControlsSystem
+Allows you to bind actions to controls, and check if those actions are being performed. Registering this system disables the context menu, so that we can right click.
+
+## Usage
+```javascript
+var world = new hitagi.World();
+var controlsSystem = world.register(new hitagi.systems.ControlsSystem());
+
+controlsSystem.bind(32, 'jump');
+controlsSystem.bind(37, 'left');
+controlsSystem.bind(39, 'right');
+controlsSystem.bind(38, 'up');
+controlsSystem.bind(40, 'down');
+controlsSystem.bind('m1', 'shoot');
+
+var jumping = controlsSystem.check('jump');
+var shooting = controlsSystem.check('shoot', {once: true});
+```
+
+## Constructor
+```
+parameters:
+    none
+```
+
+## Methods
+**bind**:
+Binds the name of an action to a controls input. Throws an error if the action name is already bound.
+```
+parameters:
+    string: Keycode to poll, or 'm1'/'m2'
+    string: Action name
+return: nothing
+```
+
+**unbind**:
+Unbinds an action. Throws an error if the action is not bound.
+```
+parameters:
+    string: Action name
+return: nothing
+```
+
+**getMouse**:
+Returns the current mouse position.
+```
+parameters:
+    none
+return: {
+    number: x position of mouse
+    number: y position of mouse
+}
+```
