@@ -31,7 +31,7 @@ parameters:
 
 ## Methods
 **add**:
-Add an Entity to the World. All registered Systems build the Entity and track it if they choose to.
+Add an Entity to the World. All registered Systems build the Entity and track it if they want to.
 ```
 parameters:
     entity - Entity to be added.
@@ -39,7 +39,7 @@ return: World, for chaining
 ```
 
 **remove**:
-Remove an Entity from the World. All registered Systems destroy the Entity and stop tracking it if they are.
+Remove an Entity from the World. All registered Systems destroy the Entity and stop tracking it.
 ```
 parameters:
     entity - Entity to be removed.
