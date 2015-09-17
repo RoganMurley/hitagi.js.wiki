@@ -3,7 +3,7 @@ A **Component** represents some aspect of an [Entity's](https://github.com/Rogan
 ## Usage
 
 Object literals are great for prototyping:
-```
+```javascript
 var positionComponent = {
     $id: 'position',
     x: 0,
@@ -12,7 +12,7 @@ var positionComponent = {
 ```
 
 Constructor functions provide a more robust and reusable solution:
-```
+```javascript
 var PositionComponent = function (params) {
     this.$id = 'position';
     this.x = params.x;
@@ -21,7 +21,7 @@ var PositionComponent = function (params) {
 ```
 
 Example usage:
-```
+```javascript
 var ScoreComponent = function () {
     this.$id = 'score';
     this.value = 0;
