@@ -201,5 +201,8 @@ parameters:
         x: number: pretend that the Entity is at this x position
         y: number: pretend that the Entity is at this y position
     }
-return: [entity]
+return: {
+    number: x resolution vector
+    number: y resolution vector
+}
 ```
