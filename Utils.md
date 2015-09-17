@@ -1,13 +1,13 @@
 Hitagi makes use of some utility functions. These are exposed on the utils object.
 
 ## Usage
-```
+```javascript
 var dt = 60/1000;
 var rawSpeed = 100;
 var speed = utils.delta(rawSpeed, dt);
 ```
 
-```
+```javascript
 var pointA = {x: 0};
 var pointB = {};
 utils.proxy(pointA, 'x', pointB, 'x');
@@ -19,7 +19,7 @@ pointB.x = -99;
 pointB.x === pointA.x
 ```
 
-```
+```javascript
 var pointA = {x: 0};
 var pointB = {};
 utils.readOnlyProxy(pointA, 'x', pointB, 'x');
@@ -30,7 +30,7 @@ pointB.x === pointA.x
 pointB.x = -99; // Error!
 ```
 
-```
+```javascript
 var point = {x: 0};
 utils.look(
     point, 'x',
