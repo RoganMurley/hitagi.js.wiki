@@ -2,9 +2,9 @@ Welcome to the Hitagi documentation!
 
 
 Hitagi is structured as follows:
-<pre>
+```
 {
-    [Entity](https://github.com/RoganMurley/hitagi.js/wiki/Entity),
+    Entity,
     World,
     Rooms,
     utils,
@@ -32,4 +32,4 @@ Hitagi is structured as follows:
         VelocitySystem
     }
 }
-</pre>
+```
