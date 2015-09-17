@@ -2,7 +2,7 @@ Welcome to the Hitagi documentation!
 
 
 Hitagi is structured as follows:
-```
+<pre>
 {
     Entity,
     World,
@@ -32,4 +32,4 @@ Hitagi is structured as follows:
         VelocitySystem
     }
 }
-```
+</pre>
