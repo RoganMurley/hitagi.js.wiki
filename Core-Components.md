@@ -73,7 +73,7 @@ number
 ```
 
 # Collision
-Describes an AABB collision hitbox.
+Describes an AABB collision hitbox. Used by core system CollisionSystem.
 
 ## Usage
 ```javascript
