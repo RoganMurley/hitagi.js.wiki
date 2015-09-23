@@ -68,3 +68,84 @@ Entities are made of 'building blocks' called [Components](https://github.com/Ro
     );
 } ());
 ```
+
+# Seeing the Canvas
+Hitagi renders to a [canvas](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/canvas) DOM element. In order to see what's being rendered we need that DOM element in our document! It's exposed as the `view` property of our render system, so we just append that to our document.
+
+```
+(function () {
+    "use strict";
+
+    var world = new hitagi.World();
+
+    var renderSystem = new hitagi.systems.PixiRenderSystem();
+    world.register(renderSystem);
+
+    document.body.appendChild(renderSystem.view);
+
+    world.add(
+        new hitagi.Entity()
+            .attach(new hitagi.components.Position({
+                x: 300,
+                y: 200
+            }))
+            .attach(new hitagi.components.graphics.Graphic())
+            .attach(new hitagi.components.graphics.Text({
+                copy: 'Hello, World!',
+                style: {
+                    font: '32px monospace',
+                    fill: 'white'
+                }
+            }))
+    );
+} ());
+```
+
+# The Game Loop
+A game isn't much fun unless it changes over time, which we do by calling the World's `tick` method. A simple way to do this is to call the browser's function `requestAnimationFrame` recursively.
+
+We pass a delta time into the `tick` method which gets propagated to systems. For this simple example we'll use a fixed deltatime, but make sure to check out this [legendary post](http://gafferongames.com/game-physics/fix-your-timestep/) if you're doing anything more serious.
+
+As well as ticking the world forward, we also need to render stuff. This isn't done automatically in the world tick as it's often desirable to have rendering not tied to your update loop.
+
+```
+(function () {
+    "use strict";
+
+    var world = new hitagi.World();
+
+    var renderSystem = new hitagi.systems.PixiRenderSystem();
+    world.register(renderSystem);
+
+    document.body.appendChild(renderSystem.view);
+
+    world.add(
+        new hitagi.Entity()
+            .attach(new hitagi.components.Position({
+                x: 300,
+                y: 200
+            }))
+            .attach(new hitagi.components.graphics.Graphic())
+            .attach(new hitagi.components.graphics.Text({
+                copy: 'Hello, World!',
+                style: {
+                    font: '32px monospace',
+                    fill: 'white'
+                }
+            }))
+    );
+
+    requestAnimationFrame(animate);
+
+    function animate() {
+        // Update the world.
+        world.tick(1000/60);
+
+        // Render.
+        renderSystem.render();
+
+        // Next frame.
+        requestAnimationFrame(animate);
+    }
+} ());
+```
