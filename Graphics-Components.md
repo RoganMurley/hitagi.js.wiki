@@ -143,3 +143,48 @@ object: {
     fill (string)
 }
 ```
+
+# Rectangle
+Describes a Rectangle primitive.
+
+## Usage
+```javascript
+var entity = new hitagi.Entity()
+    .attach(new hitagi.components.Position({
+        x: 0,
+        y: 0
+    }))
+    .attach(new hitagi.components.graphics.Graphic())
+    .attach(new hitagi.components.graphics.Rectangle({
+        color: 0xffffff,
+        width: 32,
+        height: 32
+    }));
+```
+
+## Constructor
+```
+parameters:
+    params (object): {
+        color (hex number): primitive color hex code
+        width (number, positive): rectangle width,
+        height (number): rectangle height
+    }
+```
+
+## Properties
+
+**color**:
+```
+hex number
+```
+
+**width**:
+```
+number (positive)
+```
+
+**height**:
+```
+number (positive)
+```
