@@ -35,6 +35,66 @@ string
 number [default: 0]
 ```
 
+# Sprite
+Describes an animated sprite.
+
+## Usage
+```javascript
+var entity = new hitagi.Entity()
+    .attach(new hitagi.components.Position({
+        x: 0,
+        y: 0
+    }))
+    .attach(new hitagi.components.graphics.Graphic())
+    .attach(new hitagi.components.graphics.Sprite({
+        path: 'player.png'
+    }));
+```
+
+## Constructor
+```
+parameters:
+    params (object): {
+        path (string): path to load sprite asset from,
+        animationSpeed (number) [default: 1]: animations frames to change per seconds
+        currentFrame (number) [default: 1]: current frame number,
+        loop (boolean) [default: true]: if animation replays after it finishes
+        rotation (number) [default: 0]: sprite rotation in radians
+    }
+```
+
+## Properties
+
+**path**:
+```
+string
+```
+
+**frameCount**:
+```
+number (READ-ONLY)
+```
+
+**animationSpeed**:
+```
+number [default: 1]
+```
+
+**currentFrame**:
+```
+number [default: 1]
+```
+
+**loop**:
+```
+boolean [default: true]
+```
+
+**rotation**:
+```
+number [default: 0]
+```
+
 # Text
 Describes renderable text.
 
