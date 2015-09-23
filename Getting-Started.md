@@ -149,3 +149,5 @@ As well as ticking the world forward, we also need to render stuff. This isn't d
     }
 } ());
 ```
+
+You should now be able to see our 'Hello, World!'!
