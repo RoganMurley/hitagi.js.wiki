@@ -1,4 +1,4 @@
-Welcome to the Hitagi documentation!
+Welcome to the Hitagi documentation! Navigate using the sidebar.
 
 
 The Hitagi object which exposes the framework is structured as follows:
