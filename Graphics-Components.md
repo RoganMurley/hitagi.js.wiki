@@ -283,3 +283,49 @@ number
 ```
 number, positive
 ```
+
+# Ellipse
+Describes an Ellipse primitive.
+
+## Usage
+```javascript
+var entity = new hitagi.Entity()
+    .attach(new hitagi.components.Position({
+        x: 0,
+        y: 0
+    }))
+    .attach(new hitagi.components.graphics.Graphic())
+    .attach(new hitagi.components.graphics.Ellipse({
+        color: 0xffffff,
+        width: 32,
+        height: 32
+    }));
+```
+
+## Constructor
+```
+parameters:
+    params (object): {
+        width (number, positive): width of the ellipse
+        height (number, positive): height of ellipse,
+        color (hex number): hex color
+    }
+```
+
+## Properties
+
+**width**:
+```
+number, positive
+```
+
+**height**:
+```
+number, positive
+```
+
+**color**:
+```
+hex number
+```
+
