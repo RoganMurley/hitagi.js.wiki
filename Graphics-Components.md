@@ -1,16 +1,16 @@
-# Text
-Describes renderable text.
+# StaticSprite
+Describes a sprite that does not animate.
 
 ## Usage
 ```javascript
 var entity = new hitagi.Entity()
+    .attach(new hitagi.components.Position({
+        x: 0,
+        y: 0
+    }))
     .attach(new hitagi.components.graphics.Graphic())
-    .attach(new hitagi.components.graphics.Text({
-        copy: 'Hello, World!',
-        style: {
-            font: '32px monospace',
-            fill: 'white'
-        }
+    .attach(new hitagi.components.graphics.StaticSprite({
+        path: 'player.png'
     }));
 ```
 
@@ -18,31 +18,19 @@ var entity = new hitagi.Entity()
 ```
 parameters:
     params (object): {
-        copy (string): string of text to render
-        bitmapFont (boolean): if the font in style is a bitmapFont loaded
-        style (object): {
-            font (string): font description, for example '32px arial'
-            fill (string): name of fill color 
-        }
+        path (string): path to load sprite asset from,
+        rotation (number) [default: 0]: sprite rotation in radians
     }
 ```
 
 ## Properties
 
-**copy**:
+**path**:
 ```
 string
 ```
 
-**bitmapFont**:
+**rotation**:
 ```
-boolean
-```
-
-**style**:
-```
-object: {
-    font (string),
-    fill (string)
-}
+number [default: 0]
 ```
