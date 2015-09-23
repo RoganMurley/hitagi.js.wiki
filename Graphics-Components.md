@@ -297,7 +297,7 @@ var entity = new hitagi.Entity()
     .attach(new hitagi.components.graphics.Graphic())
     .attach(new hitagi.components.graphics.Ellipse({
         color: 0xffffff,
-        width: 32,
+        width: 48,
         height: 32
     }));
 ```
@@ -329,3 +329,40 @@ number, positive
 hex number
 ```
 
+# Circle
+Describes a Circle primitive.
+
+## Usage
+```javascript
+var entity = new hitagi.Entity()
+    .attach(new hitagi.components.Position({
+        x: 0,
+        y: 0
+    }))
+    .attach(new hitagi.components.graphics.Graphic())
+    .attach(new hitagi.components.graphics.Circle({
+        color: 0xffffff,
+        radius: 16
+    }));
+```
+
+## Constructor
+```
+parameters:
+    params (object): {
+        color (hex number): hex color
+        radius (number, positive): circle radius
+    }
+```
+
+## Properties
+
+**radius**:
+```
+number, positive
+```
+
+**color**:
+```
+hex number
+```
