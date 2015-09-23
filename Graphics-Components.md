@@ -188,3 +188,39 @@ number (positive)
 ```
 number (positive)
 ```
+
+
+# Polygon
+Describes a Polygon primitive.
+
+## Usage
+```javascript
+var entity = new hitagi.Entity()
+    .attach(new hitagi.components.Position({
+        x: 0,
+        y: 0
+    }))
+    .attach(new hitagi.components.graphics.Graphic())
+    .attach(new hitagi.components.graphics.Polygon({
+        points: [
+            0, 0,
+            10, 10,
+            20, 20
+        ]
+    }));
+```
+
+## Constructor
+```
+parameters:
+    params (object): {
+        points (array of numbers): arrays of alternating x and y co-ordinates of points
+    }
+```
+
+## Properties
+
+**points**:
+```
+array of numbers
+```
