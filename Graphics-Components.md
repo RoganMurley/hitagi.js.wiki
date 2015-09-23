@@ -224,3 +224,62 @@ parameters:
 ```
 array of numbers
 ```
+
+# Line
+Describes a Line primitive.
+
+## Usage
+```javascript
+var entity = new hitagi.Entity()
+    .attach(new hitagi.components.Position({
+        x: 0,
+        y: 0
+    }))
+    .attach(new hitagi.components.graphics.Graphic())
+    .attach(new hitagi.components.graphics.Line({
+        x1: 0,
+        y1: 0,
+        x2: 100,
+        y2: 100,
+        thickness: 5
+    }));
+```
+
+## Constructor
+```
+parameters:
+    params (object): {
+        x1 (number): relative x co-ordinate of starting point
+        y1 (number): relative y co-ordinate of starting point
+        x2 (number): relative x co-ordinate of finishing point
+        y2 (number): relative y co-ordinate of finishing point
+        thickness (number, positive) [default: 1]: line thickness
+    }
+```
+
+## Properties
+
+**x1**:
+```
+number
+```
+
+**y1**:
+```
+number
+```
+
+**x2**:
+```
+number
+```
+
+**y2**:
+```
+number
+```
+
+**thickness**:
+```
+number, positive
+```
