@@ -1,7 +1,7 @@
 Welcome to the Hitagi documentation!
 
 
-Hitagi is structured as follows:
+The Hitagi object which exposes the framework is structured as follows:
 ```
 {
     Entity,
