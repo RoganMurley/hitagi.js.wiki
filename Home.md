@@ -6,7 +6,6 @@ The Hitagi object which exposes the framework is structured as follows:
 {
     Entity,
     World,
-    Rooms,
     utils,
     components: {
         Collision,
@@ -28,6 +27,7 @@ The Hitagi object which exposes the framework is structured as follows:
         CollisionSystem,
         ControlsSystem,
         PixiRenderSystem,
+        RoomSystem,
         SoundSystem,
         VelocitySystem
     }
