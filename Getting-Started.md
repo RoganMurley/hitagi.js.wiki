@@ -150,4 +150,54 @@ As well as ticking the world forward, we also need to render stuff. This isn't d
 } ());
 ```
 
-You should now be able to see our 'Hello, World!'!
+You should now be able to see our 'Hello, World!' text!
+
+# Interaction
+A game needs interaction, which Hitagi helps us with using the 'ControlsSystem'. We can register the system and then bind an action to a key or mouse press. For this example we bind pressing mouse1 to the action 'doStuff'.
+
+```
+(function () {
+    "use strict";
+
+    var world = new hitagi.World();
+
+    var renderSystem = new hitagi.systems.PixiRenderSystem();
+    world.register(renderSystem);
+
+    document.body.appendChild(renderSystem.view);
+  
+    var controlsSystem = new hitagi.systems.ControlsSystem();
+    world.register(controlsSystem);
+
+    controlsSystem.bind('m1', 'doStuff');
+
+    world.add(
+        new hitagi.Entity()
+            .attach(new hitagi.components.Position({
+                x: 300,
+                y: 200
+            }))
+            .attach(new hitagi.components.graphics.Graphic())
+            .attach(new hitagi.components.graphics.Text({
+                copy: 'Hello, World!',
+                style: {
+                    font: '32px monospace',
+                    fill: 'white'
+                }
+            }))
+    );
+
+    requestAnimationFrame(animate);
+
+    function animate() {
+        // Update the world.
+        world.tick(1000/60);
+
+        // Render.
+        renderSystem.render();
+
+        // Next frame.
+        requestAnimationFrame(animate);
+    }
+} ());
+```
