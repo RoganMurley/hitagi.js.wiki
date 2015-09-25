@@ -105,8 +105,8 @@ var entity = new hitagi.Entity()
     .attach(new hitagi.components.graphics.Text({
         copy: 'Hello, World!',
         style: {
-            font: '32px monospace',
-            fill: 'white'
+            font: '72px monospace',
+            fill: 0x111222
         }
     }));
 ```
@@ -139,8 +139,8 @@ boolean
 **style**:
 ```
 object: {
-    font (string),
-    fill (string)
+    font (string) [default: '32px monospace'],
+    fill (hex number) [default: 0xffffff]
 }
 ```
 
