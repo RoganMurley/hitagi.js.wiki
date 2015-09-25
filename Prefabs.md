@@ -1,1 +1,1 @@
-Prefabs have only just been released in v1.1, so aren't documented yet :(
+Prefabs are Entities which come 'prefabricated', meaning that they already have some useful components attached! This cuts down on tedious boilerplate, so that you don't have to add a Position, Velocity or Graphic Component to almost *every* Entity in your game.
