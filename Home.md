@@ -23,6 +23,12 @@ The Hitagi object which exposes the framework is structured as follows:
             Text
         }
     },
+    prefabs: {
+        Base,
+        Body,
+        Static,
+        StaticBody
+    }
     systems: {
         CollisionSystem,
         ControlsSystem,
