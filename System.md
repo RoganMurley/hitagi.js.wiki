@@ -3,9 +3,11 @@ A **System** describes how the game state responds to changes in the [World](htt
 ## Usage
 ```javascript
 var VelocitySystem = {
-    update: function (entity, dt) {
-        entity.c.position.x += utils.delta(entity.c.velocity.xspeed, dt);
-        entity.c.position.y += utils.delta(entity.c.velocity.yspeed, dt);
+    update: {
+        velocity: function (entity, dt) {
+            entity.c.position.x += utils.delta(entity.c.velocity.xspeed, dt);
+            entity.c.position.y += utils.delta(entity.c.velocity.yspeed, dt);
+        }
     }
 };
 ```
