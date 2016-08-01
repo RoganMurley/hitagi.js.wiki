@@ -4,7 +4,7 @@ Hitagi is easy to get started with, but requires some boilerplate as it's a fram
 # An (Almost) Blank Slate
 For historical reasons JavaScript code should be put in something called [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode). This stops a lot of common errors from failing silently and avoids countless other headaches. See below for an example of some code in strict mode:
 
-```
+```javascript
 (function () {
     "use strict";
 
@@ -15,7 +15,7 @@ For historical reasons JavaScript code should be put in something called [strict
 # Creating the World
 A [World](https://github.com/RoganMurley/hitagi.js/wiki/World) wires parts of our game together.
 
-```
+```javascript
 (function () {
     "use strict";
 
@@ -26,7 +26,7 @@ A [World](https://github.com/RoganMurley/hitagi.js/wiki/World) wires parts of ou
 # Registering Systems
 [Systems](https://github.com/RoganMurley/hitagi.js/wiki/System) describe our game's behaviour. For now we just want to draw something on the screen, so we'll need a render system.
 
-```
+```javascript
 (function () {
     "use strict";
 
@@ -42,7 +42,7 @@ A [World](https://github.com/RoganMurley/hitagi.js/wiki/World) wires parts of ou
 
 Entities are made of 'building blocks' called [Components](https://github.com/RoganMurley/hitagi.js/wiki/Component). An Entity with no Components attached doesn't really represent much of anything. We attach a Position component to give the entity a position on the page, a Graphic component to make it renderable by our render system and a Text component to describe, you guessed it, our 'Hello, World!' text!
 
-```
+```javascript
 (function () {
     "use strict";
 
@@ -72,7 +72,7 @@ Entities are made of 'building blocks' called [Components](https://github.com/Ro
 # Seeing the Canvas
 Hitagi renders to a [canvas](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/canvas) DOM element. In order to see what's being rendered we need that DOM element in our document! It's exposed as the `view` property of our render system, so we just append that to our document.
 
-```
+```javascript
 (function () {
     "use strict";
 
@@ -108,7 +108,7 @@ We pass a delta time into the `tick` method which gets propagated to systems. Fo
 
 As well as ticking the world forward, we also need to render stuff. This isn't done automatically in the world tick as it's often desirable to have rendering not tied to your update loop.
 
-```
+```javascript
 (function () {
     "use strict";
 
